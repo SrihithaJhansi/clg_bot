@@ -1,0 +1,7 @@
+streamlit
+yfinance
+pandas
+matplotlib
+plotly
+google-generativeai
+python-dotenv
